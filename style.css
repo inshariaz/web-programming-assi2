@@ -1,0 +1,322 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #eef3f8;
+    color: #263238;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Task 1: Main heading has a different background colour */
+header {
+    background-color: #183b56;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.subtitle {
+    margin-bottom: 0;
+}
+
+/* Task 2: Navigation menu uses flex display */
+.navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    background-color: #102a3d;
+    padding: 12px;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+/* Task 1: Link hover and visited colours */
+.navbar a:hover,
+.resource-list a:hover {
+    color: #ffcc66;
+    background-color: #315b75;
+}
+
+.resource-list a:visited {
+    color: #7950a3;
+}
+
+.navbar a:visited {
+    color: #d9c5f0;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 25px auto;
+}
+
+/* Task 1: Styled main container with border and rounded corners */
+.content-section {
+    background-color: white;
+    border: 2px solid #c6d6e2;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.content-section h2 {
+    color: #183b56;
+    border-bottom: 2px solid #d8e5ee;
+    padding-bottom: 8px;
+}
+
+/* Task 1: Grouped selector */
+h1, h2, h3, p {
+    letter-spacing: 0.2px;
+}
+
+/* Task 1: Nested selector */
+.content-section p {
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.resource-list a {
+    color: #176b87;
+    font-weight: bold;
+}
+
+.department-image {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border: 4px solid #183b56;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.image-caption {
+    text-align: center !important;
+    color: #526575;
+    font-style: italic;
+}
+
+.center-heading {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Task 2: Relative container and absolutely positioned badge */
+.notice-box {
+    position: relative;
+    background-color: #eaf5fb;
+    border: 1px solid #a9cbdc;
+    border-radius: 8px;
+    padding: 18px;
+    padding-right: 75px;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #d94841;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Task 2: Gallery images arranged in rows */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.gallery figure {
+    width: calc(33.333% - 18px);
+    min-width: 220px;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid #c6d6e2;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #f8fbfd;
+}
+
+.gallery img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Task 2: Image hover effect */
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.25);
+}
+
+.gallery figcaption {
+    padding: 7px 0 3px;
+    font-weight: bold;
+}
+
+/* Task 3: Registration form styling */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.todo-controls input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #aab9c4;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Task 2: Additional pseudo-classes */
+.form-group input:focus,
+.todo-controls input:focus {
+    outline: 2px solid #4b9bb8;
+    border-color: #176b87;
+}
+
+.form-group:nth-child(even) label {
+    color: #176b87;
+}
+
+.primary-button {
+    background-color: #176b87;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 11px 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.primary-button:hover {
+    background-color: #104c62;
+}
+
+.error {
+    display: block;
+    color: #c62828;
+    min-height: 18px;
+    font-size: 13px;
+}
+
+.success-message {
+    color: #24733c;
+    font-weight: bold;
+}
+
+/* Task 4: To-do list appearance */
+.todo-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.todo-controls input {
+    flex: 1;
+}
+
+.task-list {
+    padding-left: 22px;
+}
+
+.task-list li {
+    margin: 9px 0;
+    padding: 8px;
+    background-color: #f1f6f9;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.task-list li.done {
+    color: #687780;
+    text-decoration: line-through;
+    background-color: #e2f2e6;
+}
+
+.delete-button {
+    float: right;
+    background-color: #c62828;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 9px;
+    cursor: pointer;
+}
+
+/* Task 2: Fixed button at bottom-right corner */
+.back-to-top {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 10;
+    background-color: #183b56;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 22px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top:hover {
+    background-color: #176b87;
+}
+
+footer {
+    text-align: center;
+    background-color: #102a3d;
+    color: white;
+    padding: 12px;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 650px) {
+    .main-container {
+        width: 94%;
+    }
+
+    .content-section {
+        padding: 17px;
+    }
+
+    .gallery figure {
+        width: 100%;
+    }
+
+    .todo-controls {
+        flex-direction: column;
+    }
+}
